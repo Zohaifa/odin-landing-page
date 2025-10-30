@@ -66,3 +66,32 @@ header{
     align-items: center;
     justify-content: center;
 }
+.info-section{
+    padding: 100px 250px;
+}
+.info-title{
+    text-align: center;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    padding: 20px;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card > div{
+    border: 2px solid #3882F6;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+}
+.card > p{
+    color: grey;
+    text-align: center;
+}
