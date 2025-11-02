@@ -52,7 +52,8 @@ header{
 .hero-info  button{
     background-color: #3882F6;
     color: #F9FAF8;
-    padding: 5px 20px;
+    padding: 10px 40px;
+    font-weight: bold;
     border-radius: 5px;
     border: none;
     display: inline-block;
@@ -94,4 +95,56 @@ header{
 .card > p{
     color: grey;
     text-align: center;
+}
+.quote-section{
+    background-color: #E5E7EB;
+}
+.quote-container{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 250px;  
+}
+.main-quote{
+    color: #1F2937;
+    font-weight: 300;
+    font-size: 36px;
+    align-self: center;
+    font-style: italic;
+}
+.quote-citation{
+    align-self:flex-end;
+    font-weight: bold;  
+}
+.call-to-action{
+    margin: auto;
+    margin-top: 75px;
+    margin-bottom: 75px;
+    height: 150px;
+    width: 70%;
+    background-color: #3882F6;    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.cta-para{
+    color: #F9FAF8;
+}
+.cta-btn > button{
+    border: 1px solid #F9FAF8;
+    padding: 10px 40px;
+    border-radius: 5px;
+    background-color: #3882F6; 
+    color: #F9FAF8;
+    font-weight: bold;
+}
+
+footer{
+    height: 100px;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
